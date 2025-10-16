@@ -1,0 +1,102 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calculator {
+  width: 18.5rem;
+  border-radius: 2rem;
+  background-color: #000000;
+}
+
+button:hover {
+  filter: brightness(110%);
+}
+
+.buttons {
+  font-family:'Courier New', Courier, monospace;
+  width: 17.5rem;
+  padding: 0.5rem;
+
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  gap: 0.5rem;
+}
+.buttons button {
+  border-radius: 2rem;
+  width: 4rem;
+  height: 4rem;
+  border: none;
+  font-size: 2rem;
+  font-weight: 175;
+}
+.buttons button:active {
+  filter: brightness(130%);
+}
+
+.left-side {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.numpad {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  flex-direction: row;
+  width: 13rem;
+  gap: 0.5rem;
+}
+.numpad button {
+  background-color: #333333;
+  color: #fefefe;
+}
+.numpad .zero {
+  width: 8.5rem;
+  text-align: left;
+  padding-left: 1.5rem;
+}
+
+.special {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  width: 13rem;
+  gap: 0.5rem;
+}
+.special button {
+  background-color: #a5a5a5;
+  color: #000000;
+}
+
+.functions {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.functions button {
+  background-color: #fe9605;
+  color: #ffffff;
+}
+
+#display {
+  border: none;
+  color: #ffffff;
+  font-size: 2rem;
+  font-weight: 175;
+  text-align: right;
+  width: 17rem;
+  height: 4rem;
+  background-color: #000000;
+  border-radius: 2rem;
+}
+.display {
+  display: flex;
+  justify-content: center;
+}
